@@ -464,4 +464,3 @@ Logistic regression and LinearSVC achieve perfect accuracy (1.0). However, when 
 
 Our best model is **LinearSVC** with the hyperparameters: _C_ = 10 **,** `penalty` **= L2, and** `tol` = 10 _[−]_[1] . It achieves a perfect **accuracy of 1.0** with the lowest training time of **1.2835 seconds** among all models with perfect accuracy, making it the most optimal choice in terms of both performance and computational efficiency. 
 
-11 
